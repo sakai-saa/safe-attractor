@@ -14,6 +14,39 @@ Safe Attractor Architecture: preserving future action possibilities before AI ac
 
 > Here, “return” does not mean returning to an identical past state. It means returning to a region where differences, future action possibilities, and continued updating remain possible.
 
+## ドミノ3行 / Domino Three Lines
+
+1. **The next state determines which actions remain available later.**  
+   次の状態が、その後にどの行動が可能であるかを決める。
+
+2. **Which actions remain available, for whom, and who can still decide?**  
+   どの行動が、誰に残され、誰がまだ選択できるのか？
+
+3. **Use that answer before choosing what to execute.**  
+   何を実行するか選択する前に、その答えを使う。
+
+## SAA統一力学式 / SAA Unified Dynamics Equation
+```math
+\frac{dO_i}{dt}
+=
+-\alpha_i\nabla V_i(O_i)
++\beta_iJ_i\nabla V_i(O_i)
++\gamma_iD_i(O_i)
++\sum_{j\ne i}K_{ij}(t)H_{ij}(O_j,O_i)
++u_i(O_i,t)
+```
+
+### 各項の役割 / Roles of the Terms
+
+| Term | 日本語 | English |
+| --- | --- | --- |
+| 1 | 引力・回帰・安定化 | Attraction, return, and stabilization |
+| 2 | 回転・方向転換 | Rotation and redirection |
+| 3 | 内部探索・拡散 | Internal exploration and diffusion |
+| 4 | 存在間の結合 | Coupling between entities |
+| 5 | 外部・制御入力 | External and control input |
+
+
 ## Author
 Jun Sakai  
 ORCID: 0009-0006-3194-9990
