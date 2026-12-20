@@ -1,7 +1,5 @@
 # Safe Attractor Architecture (SAA)
-Safe Attractor Architecture (SAA) is a research framework
-for stabilizing AI systems via attractor dynamics,
-free energy principles, and safety-oriented control.
+Safe Attractor Architecture: preserving future action possibilities before AI acts.
 
 ## Author
 Jun Sakai  
