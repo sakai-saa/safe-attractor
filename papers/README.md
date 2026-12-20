@@ -1,5 +1,11 @@
 # Papers
 
+> **Historical research archive**
+>
+> These papers document earlier stages of the SAA research.
+> Some concepts and formulations do not represent the current SAA Core.
+> For the current definition, see the repository's [main README](../README.md).
+
 This directory serves as an index for research outputs related to the  
 Safe Attractor Architecture (SAA) project.
 
