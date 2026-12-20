@@ -53,3 +53,18 @@ ORCID: 0009-0006-3194-9990
 
 ## Status
 Active research project.
+
+## License / ライセンス
+
+The AI3 Declaration, Domino Three Lines, and SAA Unified
+Dynamics Equation presented in this README are made available
+under the Creative Commons Attribution 4.0 International
+(CC BY 4.0) license, to the extent applicable.
+
+Anyone is welcome to use, share, adapt, and build upon
+these materials, including for commercial purposes,
+with appropriate attribution.
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+Copyright © 2026 Jun Sakai
