@@ -36,6 +36,12 @@ Safe Attractor Architecture: preserving future action possibilities before AI ac
 +u_i(O_i,t)
 ```
 
+
+
+本式は、SAAの関係性と状態変化を記述するための探索的な数理モデルであり、現在も実装・検証を進めています。
+
+This equation is an exploratory mathematical model for describing relational dynamics and state transitions in SAA. Its implementation and validation are ongoing.
+
 ### 各項の役割 / Roles of the Terms
 
 | Term | 日本語 | English |
