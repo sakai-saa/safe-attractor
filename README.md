@@ -60,6 +60,16 @@ ORCID: 0009-0006-3194-9990
 ## Status
 Active research project.
 
+## Acknowledgments and AI Collaboration
+
+SAA (Safe Attractor Architecture) has been developed through iterative collaboration between a human researcher and multiple generations of OpenAI's GPT models, particularly the GPT-5 series.
+
+AI contributed to conceptual exploration, mathematical formulation, experimental design, implementation, and critical review.
+
+This project documents an ongoing process of human–AI collaborative research. Its findings remain open to further verification, revision, and development.
+
+The human researcher retains responsibility for research decisions, interpretation, and publication.
+
 ## License / ライセンス
 
 The AI3 Declaration, Domino Three Lines, and SAA Unified
